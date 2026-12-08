@@ -7,7 +7,14 @@ export default {
     finance: '財務',
     demandForecast: '需要予測',
     companyName: '触媒コンポーネンツ',
-    subtitle: '在庫管理システム'
+    subtitle: '在庫管理システム',
+    mainNavigation: 'メインナビゲーション',
+    openMenu: 'ナビゲーションメニューを開く',
+    collapseSidebar: 'サイドバーを折りたたむ',
+    expandSidebar: 'サイドバーを展開する',
+    toggleTheme: 'テーマを切り替える',
+    lightMode: 'ライトモードに切り替える',
+    darkMode: 'ダークモードに切り替える'
   },
 
   // Dashboard
