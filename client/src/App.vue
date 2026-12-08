@@ -27,9 +27,9 @@
           <svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
           <span>{{ t('nav.demandForecast') }}</span>
         </router-link>
-        <router-link to="/reports" class="nav-item" active-class="is-active" title="Reports">
+        <router-link to="/reports" class="nav-item" active-class="is-active" :title="t('nav.reports')">
           <svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>
-          <span>Reports</span>
+          <span>{{ t('nav.reports') }}</span>
         </router-link>
       </nav>
       <div class="sidebar-footer">
