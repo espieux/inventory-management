@@ -74,6 +74,24 @@ export const api = {
     return response.data
   },
 
+  async getQuarterlyReports(filters = {}) {
+    const params = new URLSearchParams()
+    for (const key of ['warehouse', 'category', 'status', 'month']) {
+      if (filters[key] && filters[key] !== 'all') params.append(key, filters[key])
+    }
+    const response = await axios.get(`${API_BASE_URL}/reports/quarterly?${params.toString()}`)
+    return response.data
+  },
+
+  async getMonthlyTrends(filters = {}) {
+    const params = new URLSearchParams()
+    for (const key of ['warehouse', 'category', 'status', 'month']) {
+      if (filters[key] && filters[key] !== 'all') params.append(key, filters[key])
+    }
+    const response = await axios.get(`${API_BASE_URL}/reports/monthly-trends?${params.toString()}`)
+    return response.data
+  },
+
   async getTasks() {
     const response = await axios.get(`${API_BASE_URL}/tasks`)
     return response.data
